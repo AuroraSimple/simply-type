@@ -15,7 +15,7 @@ Thumbs.db
 # Logs
 *.log
 
-# Env / Secrets
+# Secrets
 .env
 *.env
 application-secret.properties
@@ -23,6 +23,3 @@ application-local.properties
 
 # Java
 *.class
-
-# Maven wrapper jar is usually okay to keep, but cache is ignored
-.mvn/wrapper/maven-wrapper.jar
