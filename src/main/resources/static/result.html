@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>연습 결과 | Simply Type</title>
+  <link rel="stylesheet" href="/css/simply-type.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Simply Type</div>
+    <nav class="nav">
+      <a href="/">홈</a>
+      <a href="/world">월드</a>
+      <a href="/practice/normal">일반 연습</a>
+      <a href="/practice/dev">개발자 연습</a>
+      <a href="/records">기록</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>연습 결과</h1>
+      <p>타자연습이 완료되었습니다.</p>
+
+      <div class="stats">
+        <div class="stat">평균속도<strong><span id="resultSpeed">0</span>타</strong></div>
+        <div class="stat">정확도<strong><span id="resultAccuracy">0</span>%</strong></div>
+        <div class="stat">오타<strong><span id="resultErrors">0</span>개</strong></div>
+      </div>
+
+      <div class="button-row" style="margin-top: 24px;">
+        <a class="btn" href="/practice/normal">일반 다시 연습</a>
+        <a class="btn secondary" href="/practice/dev">개발자 다시 연습</a>
+        <a class="btn gray" href="/records">기록 보기</a>
+      </div>
+    </section>
+
+    <section class="ad-box">광고 영역: 결과 화면 하단</section>
+  </main>
+
+  <script src="/js/typing-ui.js"></script>
+  <script>initResult();</script>
+</body>
+</html>

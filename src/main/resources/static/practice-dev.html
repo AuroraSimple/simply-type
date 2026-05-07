@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>코딩 타자연습 | Simply Type</title>
+  <link rel="stylesheet" href="/css/simply-type.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Simply Type</div>
+    <nav class="nav">
+      <a href="/">홈</a>
+      <a href="/world">월드</a>
+      <a href="/practice/normal">일반 연습</a>
+      <a href="/practice/dev">코딩 연습</a>
+      <a href="/practice/error">에러 연습</a>
+      <a href="/records">기록</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">코딩 타자연습</h1>
+
+    <section class="practice-layout">
+      <div class="card">
+        <h3>카테고리</h3>
+        <div class="chips">
+          <span class="chip active">Ubuntu</span>
+          <span class="chip">Python</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">Java</span>
+          <span class="chip">TypeScript</span>
+        </div>
+
+        <h3>따라 칠 코드 / 명령어</h3>
+        <div id="targetText" class="target-box"></div>
+
+        <h3>설명</h3>
+        <div id="descText" class="explain-box"></div>
+
+        <input id="typingInput" class="typing-input" placeholder="코드 또는 명령어를 그대로 입력하세요">
+
+        <div class="stats">
+          <div class="stat">평균속도<strong><span id="speed">0</span>타</strong></div>
+          <div class="stat">정확도<strong><span id="accuracy">100</span>%</strong></div>
+          <div class="stat">오타<strong><span id="errors">0</span>개</strong></div>
+        </div>
+
+        <div class="button-row" style="margin-top: 20px;">
+          <button id="nextBtn" class="btn gray">다음 연습</button>
+          <button id="resultBtn" class="btn">결과 보기</button>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3>학습 포인트</h3>
+        <p>Ubuntu 기본 명령어와 Python, JavaScript, HTML, CSS, Java, TypeScript 코드를 손으로 입력하며 익힙니다.</p>
+        
+        <div class="game-panel">
+          <h3>Simply Type 성장 현황</h3>
+
+          <div class="game-grid">
+            <div class="game-stat">
+              포인트
+              <span id="gamePoints">0</span>
+            </div>
+            <div class="game-stat">
+              레벨
+              <span id="gameLevel">1</span>
+            </div>
+          </div>
+
+          <div class="mission-box">
+            <strong>오늘의 미션</strong>
+            <p>연습 5개 완료하기</p>
+            <div class="progress-bar">
+              <div id="missionProgress" class="progress-fill"></div>
+            </div>
+            <p id="missionText">0 / 5 완료</p>
+          </div>
+
+          <div class="badge-box">
+            <strong>배지</strong>
+            <p id="badgeText">첫 연습을 완료해보세요.</p>
+          </div>
+
+          <div id="rewardMessage" class="reward-message"></div>
+        </div>
+
+        <div class="ad-box">광고 영역</div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="/js/typing-ui.js"></script>
+  <script>initPractice("dev");</script>
+</body>
+</html>

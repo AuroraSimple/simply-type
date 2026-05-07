@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Simply Type World</title>
+  <link rel="stylesheet" href="/css/simply-type.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Simply Type</div>
+    <nav class="nav">
+      <a href="/">홈</a>
+      <a href="/world">월드</a>
+      <a href="/practice/normal">일반 연습</a>
+      <a href="/practice/dev">코딩 연습</a>
+      <a href="/practice/error">에러 연습</a>
+      <a href="/records">기록</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="world-hero">
+      <h1>Simply Type World</h1>
+      <p>타자연습과 코딩 연습을 하며 새로운 학습 공간을 하나씩 열어보세요.</p>
+
+      <div class="world-status">
+        <div class="world-pill">포인트: <span id="worldPoints">0</span></div>
+        <div class="world-pill">레벨: <span id="worldLevel">1</span></div>
+        <div class="world-pill">완료한 연습: <span id="worldCompleted">0</span></div>
+      </div>
+    </section>
+
+    <section class="world-map">
+      <a class="world-place" href="/practice/normal">
+        <div class="place-icon">🌲</div>
+        <h3>문장 숲</h3>
+        <p>일반 문장을 입력하며 기본 타자 속도와 정확도를 키우는 공간입니다.</p>
+        <span class="place-tag">일반 타자연습</span>
+      </a>
+
+      <a class="world-place" href="/practice/dev?category=Ubuntu">
+        <div class="place-icon">🖥️</div>
+        <h3>Ubuntu 터미널실</h3>
+        <p>기본 Linux 명령어를 손으로 입력하며 터미널 감각을 익힙니다.</p>
+        <span class="place-tag">Ubuntu</span>
+      </a>
+
+      <a class="world-place" href="/practice/dev?category=Python">
+        <div class="place-icon">🐍</div>
+        <h3>Python 연구소</h3>
+        <p>출력, 변수, 조건문 같은 Python 기초 코드를 타이핑합니다.</p>
+        <span class="place-tag">Python</span>
+      </a>
+
+      <a class="world-place" href="/practice/dev?category=JavaScript">
+        <div class="place-icon">⚡</div>
+        <h3>JavaScript 스튜디오</h3>
+        <p>웹 개발의 핵심 문법을 손끝으로 익히는 공간입니다.</p>
+        <span class="place-tag">JavaScript</span>
+      </a>
+
+      <a class="world-place" href="/practice/dev?category=HTML">
+        <div class="place-icon">🎨</div>
+        <h3>HTML/CSS 디자인 공방</h3>
+        <p>웹 화면 구조와 스타일 코드를 직접 입력합니다.</p>
+        <span class="place-tag">HTML / CSS</span>
+      </a>
+
+      <a class="world-place" href="/practice/dev?category=Java">
+        <div class="place-icon">☕</div>
+        <h3>Java 엔진룸</h3>
+        <p>Spring Boot와 연결되는 Java 기본 문법을 연습하는 공간입니다.</p>
+        <span class="place-tag">Java</span>
+      </a>
+
+      <a class="world-place" href="/practice/dev?category=TypeScript">
+        <div class="place-icon">🔷</div>
+        <h3>TypeScript 아카데미</h3>
+        <p>타입이 있는 JavaScript 문법을 익히는 실무형 공간입니다.</p>
+        <span class="place-tag">TypeScript</span>
+      </a>
+
+      <a class="world-place place-locked" href="#">
+        <div class="place-icon">🏆</div>
+        <h3>랭킹 아레나</h3>
+        <p>나중에 평균속도, 정확도, 연속 학습 기록으로 경쟁하는 공간입니다.</p>
+        <span class="place-tag">추후 확장</span>
+      </a>
+
+      <a class="world-place place-locked" href="#">
+        <div class="place-icon">🎒</div>
+        <h3>아이템 상점</h3>
+        <p>포인트로 캐릭터, 배경, 키보드 테마를 꾸미는 공간입니다.</p>
+        <span class="place-tag">추후 확장</span>
+      </a>
+    </section>
+  </main>
+
+  <script>
+    const saved = localStorage.getItem("simplyTypeGameState");
+    let state = {
+      points: 0,
+      completedTotal: 0
+    };
+
+    if (saved) {
+      try {
+        state = { ...state, ...JSON.parse(saved) };
+      } catch (e) {}
+    }
+
+    const level = Math.floor(state.points / 100) + 1;
+
+    document.getElementById("worldPoints").innerText = state.points || 0;
+    document.getElementById("worldLevel").innerText = level;
+    document.getElementById("worldCompleted").innerText = state.completedTotal || 0;
+  </script>
+</body>
+</html>

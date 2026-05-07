@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>광고 설정 | Simply Type</title>
+  <link rel="stylesheet" href="/css/simply-type.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Simply Type Admin</div>
+    <nav class="nav">
+      <a href="/">홈</a>
+      <a href="/admin/contents">콘텐츠 등록</a>
+      <a href="/admin/ads">광고 설정</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>관리자 광고 설정</h1>
+
+      <div class="form-row">
+        <label>광고 위치</label>
+        <select>
+          <option>메인 화면 하단</option>
+          <option>결과 화면 하단</option>
+          <option>기록 화면 하단</option>
+          <option>개발자 명령어 설명 영역 주변</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label>광고 코드</label>
+        <textarea placeholder="Google AdSense 코드 입력 영역"></textarea>
+      </div>
+
+      <div class="form-row">
+        <label>노출 여부</label>
+        <select>
+          <option>ON</option>
+          <option>OFF</option>
+        </select>
+      </div>
+
+      <button class="btn">저장하기</button>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Windows 에러 해결 타자연습 | Simply Type</title>
+  <link rel="stylesheet" href="/css/simply-type.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Simply Type</div>
+    <nav class="nav">
+      <a href="/">홈</a>
+      <a href="/world">월드</a>
+      <a href="/practice/normal">일반 연습</a>
+      <a href="/practice/dev">코딩 연습</a>
+      <a href="/practice/error">에러 연습</a>
+      <a href="/records">기록</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Windows 에러 해결 타자연습</h1>
+
+    <section class="error-layout">
+      <div class="card">
+        <h3>난이도</h3>
+        <div class="chips" id="difficultyChips">
+          <span class="chip active">초급</span>
+          <span class="chip">중급</span>
+          <span class="chip">상급</span>
+        </div>
+
+        <h3 class="error-filter-title">카테고리</h3>
+        <div class="chips" id="categoryChips">
+          <span class="chip active">전체</span>
+          <span class="chip">Windows/PowerShell</span>
+          <span class="chip">CMD</span>
+          <span class="chip">Java/JDK</span>
+          <span class="chip">Maven</span>
+          <span class="chip">Spring Boot</span>
+          <span class="chip">MariaDB/MySQL</span>
+          <span class="chip">Git</span>
+          <span class="chip">HTML/CSS/JavaScript</span>
+          <span class="chip">배포/AWS</span>
+        </div>
+
+        <div id="difficultyBadge" class="error-level-badge">초급</div>
+
+        <h3>에러 메시지</h3>
+        <div id="errorMessage" class="error-message-box"></div>
+
+        <div class="error-info-box">
+          <strong>의미</strong>
+          <div id="errorMeaning"></div>
+        </div>
+
+        <div class="error-info-box">
+          <strong>주요 원인</strong>
+          <div id="errorCause"></div>
+        </div>
+
+        <div class="error-info-box">
+          <strong>현재 단계</strong>
+          <div id="stageText">1단계: 확인 명령어</div>
+        </div>
+
+        <h3 id="targetTitle">따라 칠 명령어</h3>
+        <div id="targetCommand" class="solution-box"></div>
+
+        <div class="error-info-box">
+          <strong>설명</strong>
+          <div id="commandDescription"></div>
+        </div>
+
+        <input id="typingInput" class="typing-input" placeholder="현재 단계의 명령어를 그대로 입력하세요">
+
+        <div class="stats">
+          <div class="stat">평균속도<strong><span id="speed">0</span>타</strong></div>
+          <div class="stat">정확도<strong><span id="accuracy">100</span>%</strong></div>
+          <div class="stat">오타<strong><span id="errors">0</span>개</strong></div>
+        </div>
+
+        <div class="button-row" style="margin-top: 20px;">
+          <button id="nextStageBtn" class="btn">다음 단계</button>
+          <button id="nextErrorBtn" class="btn gray">다음 에러</button>
+          <button id="resultBtn" class="btn secondary">결과 보기</button>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3>학습 흐름</h3>
+        <p>에러를 외우는 것이 아니라, 실제 문제 해결 순서를 손으로 익힙니다.</p>
+
+        <div class="mission-box">
+          <strong>진행 순서</strong>
+          <p>1. 확인 명령어</p>
+          <p>2. 해결 명령어</p>
+          <p>3. 재확인 명령어</p>
+        </div>
+
+        <div class="game-panel">
+          <h3>에러 해결 성장 현황</h3>
+
+          <div class="game-grid">
+            <div class="game-stat">
+              포인트
+              <span id="gamePoints">0</span>
+            </div>
+            <div class="game-stat">
+              레벨
+              <span id="gameLevel">1</span>
+            </div>
+          </div>
+
+          <div class="mission-box">
+            <strong>오늘의 미션</strong>
+            <p>에러 해결 5개 완료하기</p>
+            <div class="progress-bar">
+              <div id="missionProgress" class="progress-fill"></div>
+            </div>
+            <p id="missionText">0 / 5 완료</p>
+          </div>
+
+          <div class="badge-box">
+            <strong>배지</strong>
+            <p id="badgeText">첫 에러를 해결해보세요.</p>
+          </div>
+
+          <div id="rewardMessage" class="reward-message"></div>
+        </div>
+
+        <div class="ad-box">광고 영역</div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="/js/error-ui.js"></script>
+  <script>initErrorPractice();</script>
+</body>
+</html>
